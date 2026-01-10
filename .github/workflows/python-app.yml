@@ -29,5 +29,5 @@ jobs:
         if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
     - name: Rodar Pytest
       run:
-        pytest test_python
+        pytest test_python.py
 
