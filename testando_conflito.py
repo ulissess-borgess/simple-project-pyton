@@ -1,1 +1,1 @@
-import tkinter
+num = 1
