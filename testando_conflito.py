@@ -1,1 +1,1 @@
-import tkinter
+nmm = 5
